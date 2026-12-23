@@ -1,0 +1,16 @@
+{
+  "name": "snugward-scan",
+  "version": "0.1.0",
+  "description": "Finds API keys left lying around in your code, git history and home folder. Read-only, offline, no dependencies.",
+  "type": "module",
+  "bin": { "snugward-scan": "bin/snugward-scan.js" },
+  "files": ["bin", "src", "README.md", "LICENSE"],
+  "engines": { "node": ">=20.10" },
+  "keywords": ["secrets", "api-keys", "secret-scanner", "security", "macos", "git"],
+  "homepage": "https://snugward.site",
+  "author": "Rushabh Yeole",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/rushabh05/snugward-scan.git" },
+  "bugs": "https://github.com/rushabh05/snugward-scan/issues",
+  "scripts": { "test": "node --test" }
+}
