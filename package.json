@@ -12,5 +12,6 @@
   "license": "MIT",
   "repository": { "type": "git", "url": "git+https://github.com/rushabh05/snugward-scan.git" },
   "bugs": "https://github.com/rushabh05/snugward-scan/issues",
-  "scripts": { "test": "node --test" }
+  "scripts": { "test": "node --test" },
+  "publishConfig": { "registry": "https://registry.npmjs.org/", "access": "public" }
 }

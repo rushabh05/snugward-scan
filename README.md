@@ -3,7 +3,7 @@
 Finds API keys and other secrets left lying around in your code and on your Mac.
 
 ```bash
-npx github:rushabh05/snugward-scan ~/Projects
+npx snugward-scan ~/Projects
 ```
 
 It needs Node.js 20.10 or newer and git. It has no dependencies.
